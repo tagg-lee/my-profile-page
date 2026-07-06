@@ -1,0 +1,9 @@
+# macOS가 자동으로 만드는 잡파일 (올릴 필요 없음)
+.DS_Store
+
+# 비밀정보 파일은 절대 커밋하지 않기
+.env
+.env.*
+*.key
+*.pem
+secrets.*
